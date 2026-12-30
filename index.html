@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Мовник — онлайн-перекладач тексту між десятьма мовами.">
+  <meta name="theme-color" content="#174b36">
+  <title>Мовник — онлайн-перекладач</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#translator">Перейти до перекладача</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand" aria-label="Мовник, головна">
+        <span class="brand-mark" aria-hidden="true">м<span>.</span></span>
+        <span>мовник<span class="brand-dot">.</span></span>
+      </a>
+      <a class="header-link" href="#about">Про сервіс <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="container">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Зрозумій <span>будь-якою<br class="desktop-break"> мовою.</span></h1>
+        <p>Перекладай текст між 10 мовами — просто, швидко та без реєстрації.</p>
+      </div>
+      <div class="intro-art" aria-hidden="true">
+        <div class="art-circle"></div>
+        <span class="bubble bubble-one">Hello!</span>
+        <span class="bubble bubble-two">Привіт!</span>
+        <span class="bubble bubble-three">Hola!</span>
+      </div>
+    </section>
+    <section class="translator" id="translator" aria-label="Перекладач">
+      <div class="panel source-panel">
+        <div class="panel-top">
+          <label for="sourceLang">Мова оригіналу</label>
+          <select id="sourceLang" aria-label="Мова оригіналу"></select>
+        </div>
+        <div class="editor">
+          <label class="sr-only" for="sourceText">Текст для перекладу</label>
+          <textarea id="sourceText" placeholder="Введіть текст для перекладу..." maxlength="2000" spellcheck="true"></textarea>
+          <div class="editor-tools">
+            <button type="button" id="clearBtn" class="text-btn" disabled>Очистити</button>
+            <span id="counter" class="counter">0 / 2000</span>
+          </div>
+        </div>
+      </div>
+      <button type="button" id="swapBtn" class="swap-btn" title="Поміняти мови місцями" aria-label="Поміняти мови місцями">⇄</button>
+      <div class="panel target-panel">
+        <div class="panel-top">
+          <label for="targetLang">Мова перекладу</label>
+          <select id="targetLang" aria-label="Мова перекладу"></select>
+        </div>
+        <div class="editor">
+          <label class="sr-only" for="targetText">Результат перекладу</label>
+          <textarea id="targetText" placeholder="Тут з'явиться переклад..." readonly></textarea>
+          <div class="editor-tools">
+            <button type="button" id="copyBtn" class="text-btn" disabled><span aria-hidden="true">▣</span> Копіювати</button>
+            <span class="counter" id="resultCounter">0 симв.</span>
+          </div>
+        </div>
+      </div>
+      <div class="action-bar">
+        <div class="status" id="status" role="status" aria-live="polite">Виберіть мови та введіть текст.</div>
+        <button type="button" id="translateBtn" class="primary-btn" disabled>Перекласти <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+    <section class="below-card">
+      <button id="exampleBtn" class="example-btn" type="button">Спробувати приклад <span aria-hidden="true">→</span></button>
+      <span class="shortcut">Комбінація клавіш: <kbd>Ctrl</kbd> + <kbd>Enter</kbd></span>
+    </section>
+    <section id="about" class="about">
+      <div>
+        <h2>10 мов, один перекладач.</h2>
+        <p>Українська, англійська, польська, німецька, іспанська, французька, італійська, португальська, чеська та російська.</p>
+      </div>
+      <div class="about-note">
+        <h3>Важливо знати</h3>
+        <p>Переклад надсилається до сервісу <a href="https://mymemory.translated.net/" target="_blank" rel="noopener noreferrer">MyMemory</a>. Не вводьте конфіденційні дані. Потрібен інтернет; безкоштовний API має добові обмеження, а автоматичний переклад може містити помилки.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="container footer"><span>Мовник · Онлайн-перекладач</span><a href="https://mymemory.translated.net/doc/usagelimits.php" target="_blank" rel="noopener noreferrer">Ліміти сервісу</a></footer>
+  <noscript><p class="noscript">Увімкніть JavaScript у браузері, щоб користуватися перекладачем.</p></noscript>
+</body>
+</html>
